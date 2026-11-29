@@ -161,6 +161,7 @@ end
     include("test_slicedSeparableSum.jl")
     include("test_precomposedSlicedSeparableSum.jl")
     include("test_recursivearraytools.jl")
+    include("test_groupedSeparableSum.jl")
     include("test_sum.jl")
     include("test_reshapeInput.jl")
 end
